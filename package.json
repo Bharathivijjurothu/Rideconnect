@@ -1,0 +1,18 @@
+{
+  "name": "rideconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RideConnect — Intelligent, Community-Driven Full-Stack Carpooling Platform",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongoose": "^9.13.6"
+  }
+}
